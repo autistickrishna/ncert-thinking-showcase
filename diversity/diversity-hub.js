@@ -144,7 +144,13 @@ function renderEngine() {
       ${UNITS.map((u) => { const c = unitCounts(u.id); return `<button type="button" class="card card-btn" data-jump="${u.id}"><div class="card-meta">${u.code} · ${c.done}/${c.total} Mastered</div><h3>${u.title}</h3><p>${u.sub}</p></button>`; }).join('')}
       <button type="button" class="card card-btn dashed" data-jump="acts"><div class="card-meta" style="color:var(--sem-amber)">TRACKER</div><h3>10 Activities &amp; 20 Terms</h3><p>Interactive NCERT activity checklist + complete chapter glossary.</p></button>
       <button type="button" class="card card-btn dashed" data-jump="flash"><div class="card-meta" style="color:var(--sem-ans)">RECALL · FLIP CARDS</div><h3>23 Active Recall Cards</h3><p>Keyboard flip practice (Space / ← → / M) with Unmastered filter.</p></button>
-    </div>`;
+    </div>
+    <div class="sec-head"><h2>External Mastery Roadmap</h2></div>
+    <div class="table-wrap"><table><thead><tr><th>Stage</th><th>Best-Fit Resource</th><th>DO vs SKIP</th></tr></thead><tbody>
+      <tr><td><strong>Visual &amp; Intuition</strong></td><td>Lakhmir Singh &amp; Manjit Kaur (Class 6) + Khan Academy Bio + Nature Walk</td><td><strong>DO:</strong> diagrams, soak seeds. <strong>SKIP:</strong> Latin species lists.</td></tr>
+      <tr><td><strong>Core Fluency</strong></td><td>NCERT <em>Curiosity</em> Ch 2 (pp. 9–34, Act. 2.1–2.10) + Exemplar</td><td><strong>DO:</strong> all 10 activities + Golden Rule. <strong>SKIP:</strong> passive re-reading.</td></tr>
+      <tr><td><strong>Deep Challenge</strong></td><td>Exemplar HOTS · NSO Olympiad · DK Nature Encyclopedia</td><td><strong>DO:</strong> what-if puzzles &amp; field log. <strong>SKIP:</strong> college physiology.</td></tr>
+    </tbody></table></div>`;
 }
 
 function renderUnit(uid) {
@@ -185,7 +191,15 @@ function renderUnit(uid) {
     <div class="grid-2">
       <div class="card"><h3>DICOT (2 Cotyledons)</h3><svg viewBox="0 0 300 120" class="svg-fit"><path d="M 52 16 Q 20 50 52 86 Q 84 50 52 16 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><line x1="52" y1="20" x2="52" y2="96" stroke="#15803d" stroke-width="1.8"/><text x="52" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#166534">Reticulate (net)</text><line x1="150" y1="26" x2="150" y2="88" stroke="#92400e" stroke-width="5"/><path d="M 150 42 L 130 54 M 150 48 L 170 60 M 150 62 L 134 74" stroke="#92400e" stroke-width="2"/><text x="150" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#78350f">Taproot</text><ellipse cx="234" cy="54" rx="14" ry="22" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/><ellipse cx="258" cy="54" rx="14" ry="22" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/><text x="246" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#92400e">2 Halves</text></svg><p style="margin-top:6px">Chickpea, Rajma, Hibiscus, Mustard, <strong>Radish</strong>.</p></div>
       <div class="card"><h3>MONOCOT (1 Cotyledon)</h3><svg viewBox="0 0 300 120" class="svg-fit"><path d="M 52 14 Q 34 52 52 92 Q 70 52 52 14 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><line x1="46" y1="26" x2="46" y2="82" stroke="#1d4ed8" stroke-width="1.2"/><line x1="52" y1="16" x2="52" y2="92" stroke="#1d4ed8" stroke-width="1.5"/><line x1="58" y1="26" x2="58" y2="82" stroke="#1d4ed8" stroke-width="1.2"/><text x="52" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#1e40af">Parallel Veins</text><path d="M 150 30 Q 124 56 120 88 M 150 30 Q 136 60 136 88 M 150 30 L 150 90 M 150 30 Q 164 60 164 88 M 150 30 Q 176 56 180 88" fill="none" stroke="#92400e" stroke-width="2.2"/><text x="150" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#78350f">Fibrous Cluster</text><ellipse cx="246" cy="54" rx="20" ry="24" fill="#fef08a" stroke="#a16207" stroke-width="1.8"/><text x="246" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#854d0e">1</text><text x="246" y="112" text-anchor="middle" font-size="9.2" font-weight="800" fill="#854d0e">1 Piece</text></svg><p style="margin-top:6px">Grass, Wheat, Maize, Rice, Onion, <strong>Banana</strong>.</p></div>
-    </div>`;
+    </div>
+    <div class="sec-head"><h2>All 5 Plant Groups (Full Comparison)</h2></div>
+    <div class="table-wrap"><table><thead><tr><th>Group</th><th>Height</th><th>Stem</th><th>Branching</th><th>Examples</th></tr></thead><tbody>
+      <tr><td><strong>Herbs</strong></td><td>Short</td><td>Soft, green, tender</td><td>Few or none</td><td>Tomato, Mint, Tulsi, Coriander, Wheat, Grass</td></tr>
+      <tr><td><strong>Shrubs</strong></td><td>Medium</td><td>Hard, woody, thin</td><td>Near the ground</td><td>Rose, Hibiscus (<em>Gudhal</em>), Jasmine, Lemon</td></tr>
+      <tr><td><strong>Trees</strong></td><td>Tall</td><td>Thick, hard trunk</td><td>High up</td><td>Neem, Mango, Banyan, Peepal, Deodar</td></tr>
+      <tr><td><strong>Climbers</strong></td><td>Variable</td><td>Weak, needs support</td><td>Climbs UP</td><td>Pea, Money plant, Grapevine</td></tr>
+      <tr><td><strong>Creepers</strong></td><td>Flat</td><td>Weak, spreads flat</td><td>Along ground</td><td>Pumpkin, Watermelon</td></tr>
+    </tbody></table></div>`;
   } else if (uid === 'u3') {
     body = `<div class="lab-card">
       <div class="lab-head"><div><span class="lab-tag">Live Lab · Multi-Basis Classifier</span><h3 style="margin:6px 0 0">Same 8 Animals — 4 Valid Groupings</h3></div>
@@ -199,6 +213,12 @@ function renderUnit(uid) {
       <rect x="228" y="10" width="204" height="136" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/><text x="330" y="29" text-anchor="middle" font-size="11" font-weight="800" fill="#1e40af">Mountain: Deodar</text><rect x="325" y="92" width="10" height="22" fill="#78350f"/><polygon points="330,38 292,94 368,94" fill="#15803d"/><text x="330" y="126" text-anchor="middle" font-size="9" font-weight="700" fill="#1e3a8a">Cone sheds snow</text><text x="330" y="139" text-anchor="middle" font-size="8.6" fill="#1e40af">Sloping branches resist snapping</text>
       <rect x="446" y="10" width="204" height="136" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/><text x="548" y="29" text-anchor="middle" font-size="11" font-weight="800" fill="#065f46">Water: Fish</text><ellipse cx="546" cy="72" rx="42" ry="18" fill="#38bdf8" stroke="#0369a1" stroke-width="1.8"/><polygon points="586,72 608,54 608,90" fill="#0284c7"/><text x="548" y="126" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">Streamlined cuts drag</text><text x="548" y="139" text-anchor="middle" font-size="8.6" fill="#047857">Fins steer · Gills breathe O₂</text>
     </svg></div>
+    <div class="table-wrap"><table><thead><tr><th>Habitat</th><th>Constraint</th><th>Plant Adaptation</th><th>Animal Adaptation</th></tr></thead><tbody>
+      <tr><td><strong>Desert</strong></td><td>Heat, scarce rain, sand</td><td>Cactus: spines + water-storing green stem</td><td>Camel: padded hooves, fat hump, minimal sweat</td></tr>
+      <tr><td><strong>Mountains</strong></td><td>Snow, wind, steep rock</td><td>Deodar: cone shape · Rhododendron: shorter</td><td>Mountain goat / Yak: thick fur, sturdy hooves</td></tr>
+      <tr><td><strong>Aquatic</strong></td><td>Currents, drag, O₂</td><td>Lotus waxy float; Hydrilla thin ribbons</td><td>Fish: streamlined, fins, gills · Dolphin: blowhole</td></tr>
+      <tr><td><strong>Amphibious</strong></td><td>Land + water</td><td>—</td><td>Frog: webbed feet, strong hind legs, moist skin</td></tr>
+    </tbody></table></div>
     <div class="sem-box amber"><div class="sem-lbl">Sacred Groves &amp; Pioneers</div><strong>Sacred Groves:</strong> community-protected forest patches. <strong>Janaki Ammal</strong> (Save Silent Valley botanist) · <strong>Salim Ali</strong> (“Birdman of India”, Keoladeo National Park) · <strong>Project Tiger</strong> &amp; <strong>Cheetah Reintroduction</strong>.</div>`;
   }
 

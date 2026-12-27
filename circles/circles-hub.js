@@ -197,6 +197,25 @@ function renderEngine() {
           <tr><td><strong>5. Area Two Ways</strong></td><td>½ b₁h₁ = ½ b₂h₂ on the same triangle</td><td>Solves Ex 9.2 Q5 (9.6 m) in 3 lines without messy algebra.</td></tr>
         </tbody>
       </table>
+    </div>
+
+    <div class="sec-head"><h2>External Mastery Roadmap</h2><p>Exact resources to pair with this chapter.</p></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Stage</th><th>Resource &amp; Sections</th><th>DO vs SKIP</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Visual &amp; Intuition</strong></td><td>GeoGebra Circle Applets + <em>AoPS Intro to Geometry</em> Ch 9</td><td><strong>DO:</strong> drag arcs &amp; cyclic vertices. <strong>SKIP:</strong> power of a point &amp; radical axes.</td></tr>
+          <tr><td><strong>Core Fluency</strong></td><td>NCERT Class 9 Ch 9 (Thms 9.1–9.11, Ex 9.1–9.3) + Exemplar + R.D. Sharma</td><td><strong>DO:</strong> formal proofs for all 11 theorems &amp; Exemplar MCQs. <strong>SKIP:</strong> repetitive drill once automatic.</td></tr>
+          <tr><td><strong>Deep Challenge</strong></td><td><em>Challenge &amp; Thrill of Pre-College Maths</em> Ch 2</td><td><strong>DO:</strong> multi-step angle chasing &amp; concyclicity. <strong>SKIP:</strong> Ptolemy &amp; nine-point circle.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sec-head"><h2>Bridge Forward → Class 11 &amp; 12</h2></div>
+    <div class="grid-3">
+      <div class="card"><div class="card-meta">Coordinate Geometry</div><h3>(x−h)² + (y−k)² = r²</h3><p>Thm 9.3 becomes chord length <code>2√(r²−d²)</code> from point-to-line distance.</p></div>
+      <div class="card"><div class="card-meta">Trigonometry</div><h3>Sine Rule &amp; Radians</h3><p>Central angle drives <code>θ = l/r</code>, chord <code>2R sin(θ/2)</code>, and <code>a/sin A = 2R</code>.</p></div>
+      <div class="card"><div class="card-meta">Physics</div><h3>Circular Motion &amp; Loops</h3><p>Isosceles Δr triangle derives <code>a_c = v²/r</code>; symmetry powers Biot–Savart loops.</p></div>
     </div>`;
 }
 
@@ -220,6 +239,16 @@ function renderUnit(uid) {
     </section>
 
     ${labHtml ? `<div id="unitLabWrap">${labHtml}</div>` : ''}
+
+    ${uid === 'u1' ? `<div class="sec-head"><h2>Essential Definitions (Zero Gaps)</h2></div>
+    <div class="table-wrap"><table><thead><tr><th>Term</th><th>Exact Definition</th></tr></thead><tbody>
+      <tr><td><strong>Circle &amp; Radius (r)</strong></td><td>All points in a plane at fixed distance r from fixed centre O.</td></tr>
+      <tr><td><strong>Chord &amp; Diameter</strong></td><td>Segment joining 2 points on circle; diameter (2r) passes through O (longest chord!).</td></tr>
+      <tr><td><strong>Minor / Major Arc</strong></td><td>Continuous piece of circle shorter / longer than a semicircle.</td></tr>
+      <tr><td><strong>Segment &amp; Sector</strong></td><td>Segment = chord + arc; Sector = arc + 2 radii.</td></tr>
+      <tr><td><strong>Congruent Circles</strong></td><td>Two circles with equal radii (r₁ = r₂).</td></tr>
+      <tr><td><strong>Concyclic &amp; Cyclic Quad</strong></td><td>Points lying on one circle; quad with all 4 vertices on one circle.</td></tr>
+    </tbody></table></div>` : ''}
 
     <div class="sec-head"><h2>Theorems &amp; Formal Proofs (With Diagrams)</h2></div>
     ${thms.map((t) => `
@@ -348,6 +377,26 @@ function renderExam() {
       <div class="card"><h3>Unit III · 2 : 1 Angle Rule</h3><p>Central = 2 × inscribed. Semicircle = <strong>90°</strong>. Same segment = equal angles.</p></div>
       <div class="card"><h3>Unit IV · Cyclic Quads</h3><p>Opposite sum = <strong>180°</strong>. Exterior angle = opposite interior angle. Cyclic parallelogram = rectangle.</p></div>
     </div>
+    <div class="sec-head"><h2>Complete Formula &amp; Identity Sheet (All 10)</h2></div>
+    <div class="table-wrap"><table><thead><tr><th>Formula / Relation</th><th>Meaning</th><th>When to Use</th></tr></thead><tbody>
+      <tr><td><code>r = OA = OB = OC</code></td><td>All radii equal</td><td>First step to build isosceles triangles</td></tr>
+      <tr><td><code>d = 2r</code></td><td>Diameter = longest chord</td><td>Semicircle 90° &amp; chord bounds</td></tr>
+      <tr><td><code>AM = MB = L/2</code></td><td>OM ⊥ AB bisects chord</td><td>Before Pythagoras!</td></tr>
+      <tr><td><code>r² = d² + (L/2)²</code></td><td>Right-triangle lock</td><td>Find r, d, or L</td></tr>
+      <tr><td><code>∠POQ = 2∠PAQ</code></td><td>Central = 2 × inscribed</td><td>Watch reflex on minor arc!</td></tr>
+      <tr><td><code>∠ in semicircle = 90°</code></td><td>Diameter subtends 90°</td><td>Collinearity (90°+90°=180°)</td></tr>
+      <tr><td><code>∠PAQ = ∠PBQ</code></td><td>Same segment equal</td><td>Angle chasing across chords</td></tr>
+      <tr><td><code>∠A + ∠C = 180°</code></td><td>Opposite cyclic sum</td><td>Cyclic quads &amp; concyclicity</td></tr>
+      <tr><td><code>∠ext = ∠opp int</code></td><td>Extended cyclic side</td><td>Saves 2 algebraic steps</td></tr>
+      <tr><td><code>OO′ ⊥ AB, AC = CB</code></td><td>Line of centres bisects common chord</td><td>Two-circle numericals (Ex 9.2 Q1)</td></tr>
+    </tbody></table></div>
+    <div class="sec-head"><h2>Interleaving &amp; Concept Discrimination</h2></div>
+    <div class="table-wrap"><table><thead><tr><th>Pair</th><th>How to Tell Apart</th></tr></thead><tbody>
+      <tr><td><strong>Thm 9.8 vs Thm 9.10</strong></td><td>Same side of chord = equal · Opposite sides = sum 180°</td></tr>
+      <tr><td><strong>Interior vs Reflex (Thm 9.7)</strong></td><td>Major arc uses interior ∠ · Minor arc uses reflex (360° − θ)</td></tr>
+      <tr><td><strong>Same vs Opposite side of O</strong></td><td>Opposite ⇒ d₁ + d₂ · Same ⇒ |d₁ − d₂|</td></tr>
+      <tr><td><strong>Thm 9.5/9.6 vs Thm 9.3/9.4</strong></td><td>Comparing 2 chords ⇒ 9.5/9.6 · Splitting 1 chord ⇒ 9.3/9.4</td></tr>
+    </tbody></table></div>
     <div class="sec-head"><h2>Top 6 Red-Pen Traps</h2></div>
     <div class="table-wrap">
       <table>
