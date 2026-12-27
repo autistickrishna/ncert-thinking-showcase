@@ -3,40 +3,72 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ch 9: Circles — Zero-Gap Interactive Study Site</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>MATH09 · Circles — Interactive Study Hub</title>
+  <link rel="stylesheet" href="../assets/hub.css" />
 </head>
 <body>
-  <header class="topbar no-print">
-    <div class="topbar-left">
-      <div class="brand-mark">◯</div>
-      <div>
-        <div class="brand-title">Ch 9: Circles <span class="badge">Class 9 Maths</span></div>
-        <div class="brand-sub">Prerequisites → 11 Theorems → 3 Live Labs → All 29 Questions (Intuition + Logic + Why)</div>
+  <div class="hub-shell">
+    <!-- Sticky Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sb-brand">
+        <span class="sb-code">MATH09 · CH 09</span>
+        <div class="sb-title">Circles</div>
+        <div class="sb-sub">First-Principles Interactive Study Hub</div>
       </div>
+
+      <div class="sb-mastery">
+        <div class="sb-mastery-row"><span>Overall Mastery</span><span class="sb-pct" id="ovPct">0%</span></div>
+        <div class="prog-track"><div class="prog-fill" id="ovFill" style="width:0%"></div></div>
+        <div class="sb-mastery-sub" id="ovSub">0 of 29 questions mastered</div>
+      </div>
+
+      <div>
+        <div class="sb-group-lbl">Foundation</div>
+        <div class="sb-nav" id="navFoundation"></div>
+      </div>
+      <div>
+        <div class="sb-group-lbl">Course Units</div>
+        <div class="sb-nav" id="navUnits"></div>
+      </div>
+      <div>
+        <div class="sb-group-lbl">Active Practice</div>
+        <div class="sb-nav" id="navPractice"></div>
+      </div>
+
+      <div class="sb-footer">
+        <a class="sb-link" href="../">← Showcase Home</a>
+        <a class="sb-link" href="../diversity/">Switch to Diversity Ch 2 →</a>
+        <button type="button" class="btn-reset" id="resetBtn">Reset Progress</button>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div class="search-wrap">
+            <span style="color:var(--muted);font-size:13px">⌕</span>
+            <input type="search" id="globalSearch" placeholder="Search theorems, Q1–Q29, reflex, cyclic, traps…" />
+            <span class="kbd">/</span>
+          </div>
+          <div class="top-actions">
+            <button type="button" class="btn-ctrl" id="teachBtn" title="Show deeper intuition & examiner notes">Teach Mode</button>
+            <button type="button" class="btn-ctrl" id="themeBtn" title="Toggle Light / Dark mode">☾</button>
+          </div>
+        </div>
+        <div class="legend-bar">
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-q)"></span> Question</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-exp)"></span> Explanation</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-ans)"></span> Model Answer</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-log)"></span> Logic &amp; Notes</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-trap)"></span> Exam Trap</span>
+        </div>
+      </header>
+
+      <main class="content" id="viewRoot"></main>
     </div>
-    <nav class="tab-nav" id="tabNav">
-      <button type="button" class="tab-btn active" data-tab="prereqs">1. Prerequisites</button>
-      <button type="button" class="tab-btn" data-tab="chapter">2. Chapter &amp; Live Labs</button>
-      <button type="button" class="tab-btn" data-tab="questions">3. Questions Studio (29)</button>
-    </nav>
-    <div class="topbar-right"><a class="btn-ghost" href="../" style="text-decoration:none">← Home</a>
-      <span class="prog-pill" id="progPill">0 / 11 Thms</span>
-      <button type="button" class="btn-ghost" id="printBtn">Print</button>
-    </div>
-  </header>
+  </div>
 
-  <main class="container">
-    <!-- ============ TAB 1: PREREQUISITES ============ -->
-    <section id="tab-prereqs" class="tab-panel active"></section>
-
-    <!-- ============ TAB 2: CHAPTER & LIVE LABS ============ -->
-    <section id="tab-chapter" class="tab-panel"></section>
-
-    <!-- ============ TAB 3: QUESTIONS STUDIO ============ -->
-    <section id="tab-questions" class="tab-panel"></section>
-  </main>
-
-  <script type="module" src="app.js"></script>
+  <script type="module" src="circles-hub.js"></script>
 </body>
 </html>

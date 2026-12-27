@@ -3,34 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ch 2: Diversity in the Living World — 3-Tab Thinking Showcase</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>SCI06 · Diversity in the Living World — Interactive Study Hub</title>
+  <link rel="stylesheet" href="../assets/hub.css" />
+  <style>
+    :root { --accent: #047857; --accent-soft: #ecfdf5; }
+    html[data-theme="dark"] { --accent: #34d399; --accent-soft: rgba(16, 185, 129, 0.14); }
+  </style>
 </head>
 <body>
-  <header class="topbar no-print">
-    <div class="topbar-left">
-      <div class="brand-mark">🌿</div>
-      <div>
-        <div class="brand-title">Ch 2: Diversity in the Living World <span class="badge">Class 6 Science</span></div>
-        <div class="brand-sub">Thinking Blueprint → Complete Chapter &amp; Labs → Questions Studio (All 23 Qs)</div>
+  <div class="hub-shell">
+    <aside class="sidebar">
+      <div class="sb-brand">
+        <span class="sb-code">SCI06 · CH 02</span>
+        <div class="sb-title">Diversity in the Living World</div>
+        <div class="sb-sub">First-Principles Interactive Study Hub</div>
       </div>
-    </div>
-    <nav class="tab-nav" id="tabNav">
-      <button type="button" class="tab-btn active" data-tab="blueprint">1. Thinking Blueprint</button>
-      <button type="button" class="tab-btn" data-tab="chapter">2. Chapter &amp; Live Labs</button>
-      <button type="button" class="tab-btn" data-tab="questions">3. Questions Studio (23)</button>
-    </nav>
-    <div class="topbar-right"><a class="btn-ghost" href="../" style="text-decoration:none">← Home</a>
-      <button type="button" class="btn-ghost" id="printBtn">Print</button>
-    </div>
-  </header>
 
-  <main class="container">
-    <section id="tab-blueprint" class="tab-panel active"></section>
-    <section id="tab-chapter" class="tab-panel"></section>
-    <section id="tab-questions" class="tab-panel"></section>
-  </main>
+      <div class="sb-mastery">
+        <div class="sb-mastery-row"><span>Overall Mastery</span><span class="sb-pct" id="ovPct">0%</span></div>
+        <div class="prog-track"><div class="prog-fill" id="ovFill" style="width:0%"></div></div>
+        <div class="sb-mastery-sub" id="ovSub">0 of 23 questions mastered</div>
+      </div>
 
-  <script type="module" src="diversity-app.js"></script>
+      <div>
+        <div class="sb-group-lbl">Foundation</div>
+        <div class="sb-nav" id="navFoundation"></div>
+      </div>
+      <div>
+        <div class="sb-group-lbl">Chapter Units</div>
+        <div class="sb-nav" id="navUnits"></div>
+      </div>
+      <div>
+        <div class="sb-group-lbl">Active Practice</div>
+        <div class="sb-nav" id="navPractice"></div>
+      </div>
+
+      <div class="sb-footer">
+        <a class="sb-link" href="../">← Showcase Home</a>
+        <a class="sb-link" href="../circles/">Switch to Circles Ch 9 →</a>
+        <button type="button" class="btn-reset" id="resetBtn">Reset Progress</button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div class="search-wrap">
+            <span style="color:var(--muted);font-size:13px">⌕</span>
+            <input type="search" id="globalSearch" placeholder="Search monocot, cactus, radish, Salim Ali, Q1–Q23…" />
+            <span class="kbd">/</span>
+          </div>
+          <div class="top-actions">
+            <button type="button" class="btn-ctrl" id="teachBtn" title="Show teaching & examiner notes">Teach Mode</button>
+            <button type="button" class="btn-ctrl" id="themeBtn" title="Toggle Light / Dark mode">☾</button>
+          </div>
+        </div>
+        <div class="legend-bar">
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-q)"></span> Question</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-exp)"></span> Explanation</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-ans)"></span> Model Answer</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-log)"></span> Logic &amp; Notes</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-trap)"></span> Exam Trap</span>
+        </div>
+      </header>
+
+      <main class="content" id="viewRoot"></main>
+    </div>
+  </div>
+
+  <script type="module" src="diversity-hub.js"></script>
 </body>
 </html>
