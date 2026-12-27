@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First-Principles Study Showcase — Circles &amp; Diversity</title>
+  <style>
+    :root { --bg:#f4f6f9; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--ink); min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 32px 20px;
+    }
+    .wrap { max-width: 860px; width: 100%; }
+    .eyebrow { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: #1d4ed8; margin-bottom: 8px; }
+    h1 { font-size: clamp(28px, 4vw, 38px); font-weight: 850; letter-spacing: -0.025em; margin: 0 0 10px; line-height: 1.15; }
+    .lead { font-size: 15.5px; color: #475569; line-height: 1.6; max-width: 660px; margin: 0 0 28px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card {
+      text-decoration: none; color: inherit; background: #fff; border: 1.5px solid var(--line);
+      border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 10px;
+      box-shadow: 0 2px 12px rgba(15,23,42,0.04); transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(15,23,42,0.08); }
+    .card.blue:hover { border-color: #2563eb; }
+    .card.green:hover { border-color: #059669; }
+    .icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; font-weight: 900; }
+    .blue .icon { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .green .icon { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .tag { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    h2 { font-size: 21px; font-weight: 800; margin: 0; letter-spacing: -0.015em; }
+    .card p { font-size: 13.5px; color: #475569; line-height: 1.55; margin: 0; }
+    .cta { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 750; }
+    .blue .cta { color: #1d4ed8; }
+    .green .cta { color: #047857; }
+    .footer { margin-top: 22px; font-size: 12px; color: var(--muted); }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">First Principles · Systematic Thinking · Paper Thinking</div>
+    <h1>Two Complete Chapter Showcases</h1>
+    <p class="lead">Built to demonstrate why <strong>first-principles thinking</strong>, <strong>thinking models</strong>, <strong>live visual intuition</strong>, and <strong>paper thinking</strong> unlock any chapter without rote memorization — complete with every NCERT problem explained through <em>Decode → Intuition → Proof → Trap</em>.</p>
+
+    <div class="grid">
+      <a class="card blue" href="./circles/">
+        <div class="icon">◯</div>
+        <div class="tag">Class 9 · Maths · Ch 09</div>
+        <h2>Circles</h2>
+        <p>Prerequisites with SVGs, 3 live interactive geometry labs (Chords, Central/Inscribed Reflex Angles, Cyclic Quad), all 11 theorems, and <strong>all 29 problems</strong> (Examples, Ex 9.1–9.3, IAT Twists).</p>
+        <div class="cta">Open Circles Showcase →</div>
+      </a>
+
+      <a class="card green" href="./diversity/">
+        <div class="icon">🌿</div>
+        <div class="tag">Class 6 · Science · Ch 02</div>
+        <h2>Diversity in the Living World</h2>
+        <p>4-model Thinking Blueprint, Golden Rule (Monocot vs Dicot), interactive multi-basis Animal Classifier, habitat adaptation matrix, Sacred Groves, and <strong>23 questions</strong> (NCERT, Flashcards, HOTS).</p>
+        <div class="cta">Open Diversity Showcase →</div>
+      </a>
+    </div>
+
+    <div class="footer">Static, zero-tracking, mobile &amp; print-ready · Hosted on GitHub Pages</div>
+  </div>
+</body>
+</html>
