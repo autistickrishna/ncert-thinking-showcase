@@ -1,4 +1,5 @@
 import { renderChordLab, renderAngleLab, renderCyclicLab } from './labs.js';
+import { renderTheoremSVG } from './theorem-svgs.js';
 import { QUESTIONS } from './questions-data.js';
 
 const STORE_KEY = 'math09_hub_mastered_v1';
@@ -103,19 +104,22 @@ function renderEngine() {
       <div class="card">
         <div class="card-meta">FP-1 · Symmetry</div>
         <h3>Fixed Radius (OA = OB = r)</h3>
+        <svg viewBox="0 0 220 96" class="svg-fit" style="margin:6px 0"><polygon points="110,12 46,80 174,80" fill="#eef2ff" stroke="#1e40af" stroke-width="2"/><line x1="72" y1="42" x2="82" y2="50" stroke="#dc2626" stroke-width="2.2"/><line x1="148" y1="42" x2="138" y2="50" stroke="#dc2626" stroke-width="2.2"/><text x="110" y="9" text-anchor="middle" font-size="9" font-weight="800" fill="#1e40af">O</text><text x="68" y="75" font-size="9" font-weight="800" fill="#047857">θ</text><text x="144" y="75" font-size="9" font-weight="800" fill="#047857">θ</text></svg>
         <p>Joining any chord’s endpoints to centre O immediately builds an <strong>isosceles triangle</strong>.</p>
         <div class="without">Without it: chord proofs have no equal sides to lock congruence.</div>
       </div>
       <div class="card">
         <div class="card-meta">FP-2 · Right-Triangle Lock</div>
         <h3>OM ⊥ AB Bisects the Chord</h3>
+        <svg viewBox="0 0 220 96" class="svg-fit" style="margin:6px 0"><circle cx="110" cy="48" r="38" fill="#fff" stroke="#1e40af" stroke-width="1.6"/><line x1="79" y1="68" x2="141" y2="68" stroke="#0f172a" stroke-width="2.6"/><line x1="110" y1="48" x2="110" y2="68" stroke="#059669" stroke-width="2"/><line x1="110" y1="48" x2="141" y2="68" stroke="#dc2626" stroke-width="1.6"/><rect x="110" y="60" width="8" height="8" fill="none" stroke="#059669" stroke-width="1.4"/><text x="110" y="42" text-anchor="middle" font-size="9" font-weight="800">O</text></svg>
         <p>One perpendicular splits a chord in half and yields <code>r² = d² + (L/2)²</code>.</p>
         <div class="without">Without it: you cannot compute distances or lengths with Pythagoras.</div>
       </div>
       <div class="card">
         <div class="card-meta">FP-3 · Doubling Engine</div>
         <h3>Exterior Angle = 2θ</h3>
-        <p>In isosceles △OAP, the exterior angle doubles the base angle → <code>∠POQ = 2∠PAQ</code> and 360° forces cyclic sum 180°.</p>
+        <svg viewBox="0 0 220 96" class="svg-fit" style="margin:6px 0"><line x1="30" y1="76" x2="196" y2="76" stroke="#94a3b8" stroke-dasharray="3,3"/><polygon points="94,16 38,76 132,76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.8"/><text x="54" y="71" font-size="9" font-weight="800" fill="#6d28d9">θ</text><text x="90" y="34" font-size="9" font-weight="800" fill="#6d28d9">θ</text><text x="150" y="66" font-size="11" font-weight="900" fill="#dc2626">2θ!</text></svg>
+        <p>In isosceles △OAP, the exterior angle doubles the base angle → <code>∠POQ = 2∠PAQ</code>.</p>
         <div class="without">Without it: Theorems 9.7–9.11 feel like arbitrary memorized facts.</div>
       </div>
     </div>
@@ -217,13 +221,18 @@ function renderUnit(uid) {
 
     ${labHtml ? `<div id="unitLabWrap">${labHtml}</div>` : ''}
 
-    <div class="sec-head"><h2>Theorems &amp; Formal Proofs</h2></div>
+    <div class="sec-head"><h2>Theorems &amp; Formal Proofs (With Diagrams)</h2></div>
     ${thms.map((t) => `
       <details class="q-card" open>
         <summary><span>${t.title}</span><span class="badge-pill">${t.model}</span></summary>
         <div style="padding:14px 18px">
-          <div class="sem-box log"><div class="sem-lbl">Setup</div><strong>Given:</strong> ${t.given} &nbsp;·&nbsp; <strong>To Prove:</strong> ${t.prove}</div>
-          <div class="sem-box ans"><div class="sem-lbl">Step-by-Step Proof</div><ol style="margin:4px 0 0;padding-left:18px">${t.steps.map((s) => `<li>${s}</li>`).join('')}</ol></div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:center">
+            ${renderTheoremSVG(t.id)}
+            <div>
+              <div class="sem-box log" style="margin-top:0"><div class="sem-lbl">Setup</div><strong>Given:</strong> ${t.given} &nbsp;·&nbsp; <strong>To Prove:</strong> ${t.prove}</div>
+              <div class="sem-box ans"><div class="sem-lbl">Step-by-Step Proof</div><ol style="margin:4px 0 0;padding-left:18px">${t.steps.map((s) => `<li>${s}</li>`).join('')}</ol></div>
+            </div>
+          </div>
         </div>
       </details>`).join('')}
 
