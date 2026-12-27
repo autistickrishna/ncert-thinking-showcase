@@ -12,22 +12,25 @@
       background: var(--bg); color: var(--ink); min-height: 100vh;
       display: flex; align-items: center; justify-content: center; padding: 32px 20px;
     }
-    .wrap { max-width: 860px; width: 100%; }
+    .wrap { max-width: 1080px; width: 100%; }
     .eyebrow { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: #1d4ed8; margin-bottom: 8px; }
     h1 { font-size: clamp(28px, 4vw, 38px); font-weight: 850; letter-spacing: -0.025em; margin: 0 0 10px; line-height: 1.15; }
     .lead { font-size: 15.5px; color: #475569; line-height: 1.6; max-width: 660px; margin: 0 0 28px; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .card {
       text-decoration: none; color: inherit; background: #fff; border: 1.5px solid var(--line);
-      border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 10px;
+      border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px;
       box-shadow: 0 2px 12px rgba(15,23,42,0.04); transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
     .card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(15,23,42,0.08); }
     .card.blue:hover { border-color: #2563eb; }
     .card.green:hover { border-color: #059669; }
+    .card.red:hover { border-color: #dc2626; }
     .icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; font-weight: 900; }
     .blue .icon { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
     .green .icon { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .red .icon { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+    .red .cta { color: #b91c1c; }
     .tag { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
     h2 { font-size: 21px; font-weight: 800; margin: 0; letter-spacing: -0.015em; }
     .card p { font-size: 13.5px; color: #475569; line-height: 1.55; margin: 0; }
@@ -57,8 +60,16 @@
         <div class="icon">🌿</div>
         <div class="tag">Class 6 · Science · Ch 02</div>
         <h2>Diversity in the Living World</h2>
-        <p>4-model Thinking Blueprint, Golden Rule (Monocot vs Dicot), interactive multi-basis Animal Classifier, habitat adaptation matrix, Sacred Groves, and <strong>23 questions</strong> (NCERT, Flashcards, HOTS).</p>
+        <p>4-model Thinking Blueprint, Golden Rule (Monocot vs Dicot), interactive multi-basis Animal Classifier, habitat adaptation SVGs, Sacred Groves, and <strong>23 questions</strong>.</p>
         <div class="cta">Open Diversity Showcase →</div>
+      </a>
+
+      <a class="card red" href="./magnets/">
+        <div class="icon">🧲</div>
+        <div class="tag">Class 6 · Science · Ch 04</div>
+        <h2>Exploring Magnets</h2>
+        <p>First principles (Fe/Ni/Co, N–S pairs, Repulsion Sure Test), broken-magnet SVG, DIY compass, <strong>live flip-pole lab</strong>, safe storage, and <strong>14 questions</strong>.</p>
+        <div class="cta">Open Magnets Showcase →</div>
       </a>
     </div>
 

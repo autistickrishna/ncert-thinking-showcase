@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCI06 · Exploring Magnets — Interactive Study Hub</title>
+  <link rel="stylesheet" href="../assets/hub.css" />
+  <style>
+    :root { --accent: #b91c1c; --accent-soft: #fef2f2; }
+    html[data-theme="dark"] { --accent: #f87171; --accent-soft: rgba(248, 113, 113, 0.14); }
+  </style>
+</head>
+<body>
+  <div class="hub-shell">
+    <aside class="sidebar">
+      <div class="sb-brand">
+        <span class="sb-code">SCI06 · CH 04</span>
+        <div class="sb-title">Exploring Magnets</div>
+        <div class="sb-sub">First-Principles Interactive Study Hub</div>
+      </div>
+
+      <div class="sb-mastery">
+        <div class="sb-mastery-row"><span>Overall Mastery</span><span class="sb-pct" id="ovPct">0%</span></div>
+        <div class="prog-track"><div class="prog-fill" id="ovFill" style="width:0%"></div></div>
+        <div class="sb-mastery-sub" id="ovSub">0 of 14 questions mastered</div>
+      </div>
+
+      <div>
+        <div class="sb-group-lbl">Foundation</div>
+        <div class="sb-nav" id="navFoundation"></div>
+      </div>
+      <div>
+        <div class="sb-group-lbl">Chapter Units</div>
+        <div class="sb-nav" id="navUnits"></div>
+      </div>
+      <div>
+        <div class="sb-group-lbl">Active Practice</div>
+        <div class="sb-nav" id="navPractice"></div>
+      </div>
+
+      <div class="sb-footer">
+        <a class="sb-link" href="../">← Showcase Home</a>
+        <a class="sb-link" href="../circles/">Circles Ch 9 →</a>
+        <a class="sb-link" href="../diversity/">Diversity Ch 2 →</a>
+        <button type="button" class="btn-reset" id="resetBtn">Reset Progress</button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div class="search-wrap">
+            <span style="color:var(--muted);font-size:13px">⌕</span>
+            <input type="search" id="globalSearch" placeholder="Search poles, repulsion, compass, keepers, copper…" />
+            <span class="kbd">/</span>
+          </div>
+          <div class="top-actions">
+            <button type="button" class="btn-ctrl" id="teachBtn" title="Show deeper intuition & examiner notes">Teach Mode</button>
+            <button type="button" class="btn-ctrl" id="themeBtn" title="Toggle Light / Dark mode">☾</button>
+          </div>
+        </div>
+        <div class="legend-bar">
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-q)"></span> Question</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-exp)"></span> Explanation</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-ans)"></span> Model Answer</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-log)"></span> Logic &amp; Notes</span>
+          <span class="leg-item"><span class="leg-dot" style="background:var(--sem-trap)"></span> Exam Trap</span>
+        </div>
+      </header>
+
+      <main class="content" id="viewRoot"></main>
+    </div>
+  </div>
+
+  <script type="module" src="magnets-hub.js"></script>
+</body>
+</html>
