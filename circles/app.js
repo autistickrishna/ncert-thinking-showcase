@@ -159,7 +159,32 @@ function renderChapter() {
       </div>
 
       <div class="block">
-        <h2>Formula Sheet &amp; Common Traps</h2>
+        <h2>Formula Sheet &amp; Exam Shortcuts</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Formula / Relation</th><th>Meaning</th><th>When to Use</th></tr></thead>
+            <tbody>
+              <tr><td><code>r = OA = OB = OC</code></td><td>All radii of same circle are equal</td><td>First step to build isosceles triangles</td></tr>
+              <tr><td><code>d = 2r</code></td><td>Diameter is longest chord</td><td>Longest chord &amp; semicircle 90°</td></tr>
+              <tr><td><code>AM = MB = L/2</code> (OM ⊥ AB)</td><td>Perpendicular from O bisects chord</td><td>Chord numericals &amp; proofs</td></tr>
+              <tr><td><code>r² = d² + (L/2)²</code></td><td>Pythagoras on half-chord</td><td>Finding r, d, or L</td></tr>
+              <tr><td><code>∠POQ = 2∠PAQ</code></td><td>Central = 2 × inscribed (watch reflex!)</td><td>Converting central ↔ inscribed</td></tr>
+              <tr><td><code>∠ in semicircle = 90°</code></td><td>Diameter subtends right angle</td><td>Collinearity (90°+90°=180°) &amp; rectangles</td></tr>
+              <tr><td><code>∠PAQ = ∠PBQ</code></td><td>Angles in same segment equal</td><td>Angle chasing across chords</td></tr>
+              <tr><td><code>∠A + ∠C = 180°</code></td><td>Opposite cyclic angles supplementary</td><td>Cyclic quads &amp; concyclicity</td></tr>
+              <tr><td><code>∠ext = ∠opp interior</code></td><td>Extended side of cyclic quad</td><td>Fast shortcut skipping linear pair</td></tr>
+              <tr><td><code>OO′ ⊥ AB &amp; AC = CB</code></td><td>Line of centres bisects common chord</td><td>Two intersecting circles (Ex 9.2 Q1)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid-2" style="margin-top:12px">
+          <div class="card"><h3>4 Exam Shortcuts</h3><p><strong>1.</strong> Draw radii first to unlock isosceles triangles.<br/><strong>2.</strong> Exterior angle of cyclic quad = opposite interior.<br/><strong>3.</strong> Know 3-4-5, 6-8-10, 5-12-13, 8-15-17 triples.<br/><strong>4.</strong> Collinearity + diameters → aim for 90° + 90° = 180°.</p></div>
+          <div class="card"><h3>Spaced Repetition Plan</h3><p><strong>Day 1:</strong> Prove Thms 9.3, 9.7, 9.10 closed-book.<br/><strong>Day 3:</strong> Same-segment vs cyclic &amp; reflex checks.<br/><strong>Day 7:</strong> Mixed drill: Ex 9.2 Q5/Q6, Ex 9.3 Q8/Q11.<br/><strong>Day 21:</strong> Blind theorem-dependency map from memory.</p></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>Common Traps &amp; Interleaving Discrimination</h2>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Trap / Mistake</th><th>Why It Happens</th><th>Exact Fix</th></tr></thead>
